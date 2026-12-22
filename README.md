@@ -1,6 +1,6 @@
 # dotfiles
 
-Konfigurasi pribadi untuk **Arch Linux (CachyOS)** dengan **niri + DMS (DankMaterialShell)**, **fish**, **starship**, **ghostty**, dan **micro**.
+Konfigurasi pribadi untuk **Arch Linux (CachyOS)** dengan **niri + DMS (DankMaterialShell)**, **fish**, **starship**, dan **opencode**.
 
 ## Struktur
 
@@ -8,7 +8,7 @@ Konfigurasi pribadi untuk **Arch Linux (CachyOS)** dengan **niri + DMS (DankMate
 |---|---|
 | `starship/` | Tema prompt **Forest** untuk Starship (`starship.toml`, `preview.png`, panduan di `README.md`) |
 | `home/` | File dotfile di `$HOME`: `.bashrc`, `.bash_profile`, `.profile`, `.zshrc`, `.gitconfig` |
-| `config/` | Isi `~/.config/`: `fish/`, `ghostty/`, `niri/`, `dms/`, `micro/`, `shelly/`, `opencode/`, `environment.d/`, `gtk-3.0/`, `gtk-4.0/`, `konsolerc`, `konsolesshconfig`, `mimeapps.list`, `user-dirs.dirs` |
+| `config/` | Isi `~/.config/`: `fish/`, `niri/`, `dms/`, `shelly/`, `opencode/`, `environment.d/`, `gtk-3.0/`, `gtk-4.0/`, `konsolerc`, `konsolesshconfig`, `mimeapps.list`, `user-dirs.dirs` |
 | `local/share/konsole/` | Profil & colorscheme Konsole (`d.profile`, `Breeze.colorscheme`) |
 | `packages/` | `pkglist.txt` (182 paket eksplisit repo resmi) & `aur-pkglist.txt` (4 paket AUR) |
 
@@ -58,5 +58,5 @@ pacman -Qqm > packages/aur-pkglist.txt
 ## Catatan
 
 - **Tidak di-backup:** token OAuth `gh`, pairing `browse`, profil browser (Firefox/Helium — cookie & login), riwayat shell/atuin, `known_hosts`, file runtime (`service.json`, `fish_variables`, dll).
-- Beberapa file desktop (`gtk-*/dank-colors.css`, `ghostty/themes/dankcolors`, `niri/dms/colors.kdl`) di-generate otomatis oleh DMS — ikut disimpan supaya warnanya sama saat restore.
+- Beberapa file desktop (`gtk-*/dank-colors.css`, `niri/dms/colors.kdl`) di-generate otomatis oleh DMS — ikut disimpan supaya warnanya sama saat restore.
 - `config/opencode/opencode.json` berisi alamat server model lokal (`10.10.66.101:8080`) — sesuaikan kalau pindah mesin/jaringan.
