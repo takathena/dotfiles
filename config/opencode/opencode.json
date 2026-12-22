@@ -1,0 +1,56 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "provider": {
+    "polystrata": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "PolyStrata",
+      "options": {
+        "baseURL": "http://10.10.66.101:8080/v1",
+        "apiKey": "local-key"
+      },
+      "models": {
+        "qwen4-35b-a3b-ud-iq4_xs": {
+          "name": "Qwen4 35B-A3B (PolyStrata)",
+          "limit": {
+            "context": 262144,
+            "output": 16384
+          },
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "model": "polystrata/qwen4-35b-a3b-ud-iq4_xs",
+  "mcp": {
+    "servers": {
+      "browse": {
+        "type": "local",
+        "command": [
+          "/home/takathena/.local/bin/browse",
+          "mcp"
+        ],
+        "cwd": "/home/takathena",
+        "pool": true,
+        "environment": {
+          "OPENCODE_BROWSER_RUNTIME": "auto-update"
+        }
+      }
+    },
+    "atuin": {
+      "type": "local",
+      "command": [
+        "/home/takathena/.atuin/bin/atuin",
+        "mcp"
+      ],
+      "enabled": true
+    }
+  }
+}

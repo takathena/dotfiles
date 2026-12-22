@@ -1,0 +1,39 @@
+// ! Auto-generated file. Do not edit directly.
+// Remove `include "dms/colors.kdl"` from your config to override.
+
+layout {
+    background-color "transparent"
+
+    focus-ring {
+        active-color   "#93eed0"
+        inactive-color "#727774"
+        urgent-color   "#ff716c"
+    }
+
+    border {
+        active-color   "#93eed0"
+        inactive-color "#727774"
+        urgent-color   "#ff716c"
+    }
+
+    shadow {
+        color "#00000070"
+    }
+
+    tab-indicator {
+        active-color   "#93eed0"
+        inactive-color "#727774"
+        urgent-color   "#ff716c"
+    }
+
+    insert-hint {
+        color "#93eed080"
+    }
+}
+
+recent-windows {
+    highlight {
+        active-color   "#55b095"
+        urgent-color   "#ff716c"
+    }
+}
