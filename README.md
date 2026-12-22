@@ -59,4 +59,4 @@ pacman -Qqm > packages/aur-pkglist.txt
 
 - **Tidak di-backup:** token OAuth `gh`, pairing `browse`, profil browser (Firefox/Helium — cookie & login), riwayat shell/atuin, `known_hosts`, file runtime (`service.json`, `fish_variables`, dll).
 - Beberapa file desktop (`gtk-*/dank-colors.css`, `niri/dms/colors.kdl`) di-generate otomatis oleh DMS — ikut disimpan supaya warnanya sama saat restore.
-- `config/opencode/opencode.json` berisi alamat server model lokal (`10.10.66.101:8080`) — sesuaikan kalau pindah mesin/jaringan.
+- `config/opencode/opencode.json` berisi alamat server model lokal (`10.10.66.101:8080` PolyStrata & `10.10.66.40:20130` 9Router, model `B`) — sesuaikan kalau pindah mesin/jaringan. API key 9Router di backup sengaja memakai `{env:NINE_ROUTER_API_KEY}` (jangan commit key asli); set env var itu atau isi manual setelah restore.

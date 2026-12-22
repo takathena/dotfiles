@@ -26,9 +26,35 @@
           }
         }
       }
+    },
+    "9router": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "9Router",
+      "options": {
+        "baseURL": "http://10.10.66.40:20130/v1",
+        "apiKey": "{env:NINE_ROUTER_API_KEY}"
+      },
+      "models": {
+        "B": {
+          "name": "B (9Router combo)",
+          "limit": {
+            "context": 262144,
+            "output": 8192
+          },
+          "modalities": {
+            "input": [
+              "text",
+              "image"
+            ],
+            "output": [
+              "text"
+            ]
+          }
+        }
+      }
     }
   },
-  "model": "polystrata/qwen4-35b-a3b-ud-iq4_xs",
+  "model": "9router/B",
   "mcp": {
     "servers": {
       "browse": {
