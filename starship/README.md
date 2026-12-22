@@ -12,20 +12,11 @@ Tema ini menampilkan segmen berwarna untuk OS, user, direktori, git, bahasa pemr
 | `starship.toml` | Konfigurasi tema Forest |
 | `preview.png` | Contoh tampilan prompt |
 
-## 1. Install Starship
+## 1. Install Starship (Arch / CachyOS)
 
-Pilih salah satu sesuai sistem:
-
-- **Arch / CachyOS:** `sudo pacman -S starship`
-- **NixOS:** tambahkan `pkgs.starship` ke `environment.systemPackages`, atau dengan Home Manager:
-  ```nix
-  programs.starship.enable = true;
-  ```
-- **Script resmi (semua distro):**
-  ```sh
-  curl -sS https://starship.rs/install.sh | sh
-  ```
-- **Cara lain:** lihat [panduan instalasi resmi](https://starship.rs/guide/#%F0%9F%9A%80-installation)
+```sh
+sudo pacman -S starship
+```
 
 Verifikasi: `starship --version`
 
@@ -82,16 +73,8 @@ Tambahkan baris init Starship ke file konfigurasi shell-mu, lalu buka terminal b
   eval "$(starship init bash)"
   ```
 
-## 4. NixOS / Home Manager (opsional)
-
-Kalau repo ini dipakai untuk mendefinisikan sistem NixOS, pasang config lewat Home Manager:
-
-```nix
-home.file.".config/starship.toml".source = ./starship/starship.toml;
-```
-
-## Troubleshooting
+## 4. Troubleshooting
 
 - Prompt tidak berubah → pastikan baris `starship init …` ada di config shell dan buka terminal baru.
-- Tema tidak muncul → cek `~/.config/starship.toml` ada dan isinya benar (`starship config` untuk membuka editor).
+- Tema tidak muncul → cek `~/.config/starship.toml` ada dan isinya benar.
 - Cek konfigurasi yang terbaca: `starship print-config` (nama file aktif ada di baris `config_file`).
